@@ -1,0 +1,60 @@
+================================================================================
+RRFSv2X Ensemble Variable Monitor
+================================================================================
+Cycle: 2026112803
+Members: 30
+Files processed: 30
+Spread STD ddof: 1
+Total grid cells: 2341818
+Land grid cells: 1461560
+Ocean grid cells: 880258
+
+temperature_2m
+  Variable: t2m
+  Long name: 2-meter temperature
+  Units: K
+  Spread percentile 1: 0.183280
+  Spread percentile 10: 0.292837
+  Spread spatial mean: 0.531669
+  Spread percentile 90: 0.821694
+  Spread percentile 99: 1.240791
+  Minimum: 254.504303
+  Maximum: 301.785431
+
+specific_humidity_2m
+  Variable: q2
+  Long name: 2-meter specific humidity
+  Units: kg kg^{-1}
+  Spread percentile 1: 0.000074
+  Spread percentile 10: 0.000117
+  Spread spatial mean: 0.000269
+  Spread percentile 90: 0.000462
+  Spread percentile 99: 0.001068
+  Minimum: 0.000137
+  Maximum: 0.021952
+
+soil_moisture_layer1
+  Variable: smois
+  Long name: Soil moisture (layer 1)
+  Units: m^3 m^{-3}
+  Spread percentile 1: 0.000189
+  Spread percentile 10: 0.000467
+  Spread spatial mean: 0.004999
+  Spread percentile 90: 0.012648
+  Spread percentile 99: 0.027786
+  Minimum: 0.013476
+  Maximum: 0.492000
+
+soil_temperature_layer1
+  Variable: tslb
+  Long name: Soil temperature (layer 1)
+  Units: K
+  Spread percentile 1: 0.044566
+  Spread percentile 10: 0.243855
+  Spread spatial mean: 0.552860
+  Spread percentile 90: 0.938230
+  Spread percentile 99: 1.489081
+  Minimum: 258.248108
+  Maximum: 301.459747
+
+================================================================================
