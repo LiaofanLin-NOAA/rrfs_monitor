@@ -1,6 +1,6 @@
 {
   "title": "RRFSv2X Ensemble Variable Monitor",
-  "generated_at_utc": "2026-12-07T00:01:15.013758Z",
+  "generated_at_utc": "2026-12-07T12:01:06.651276Z",
   "lookback_json": 96,
   "soil_temperature_alert": {
     "min_k": 253.0,
@@ -8,6 +8,105 @@
     "units": "K"
   },
   "alerts": [
+    {
+      "cycle": "2026120710",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 241.681213,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 241.681213 K below 253 K"
+    },
+    {
+      "cycle": "2026120709",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 241.63533,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 241.635330 K below 253 K"
+    },
+    {
+      "cycle": "2026120708",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 243.171555,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 243.171555 K below 253 K"
+    },
+    {
+      "cycle": "2026120707",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 242.800751,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 242.800751 K below 253 K"
+    },
+    {
+      "cycle": "2026120706",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 243.787018,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 243.787018 K below 253 K"
+    },
+    {
+      "cycle": "2026120705",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 244.69342,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 244.693420 K below 253 K"
+    },
+    {
+      "cycle": "2026120704",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 245.707947,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 245.707947 K below 253 K"
+    },
+    {
+      "cycle": "2026120703",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 245.986115,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 245.986115 K below 253 K"
+    },
+    {
+      "cycle": "2026120702",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 247.832367,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 247.832367 K below 253 K"
+    },
+    {
+      "cycle": "2026120701",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 249.66597,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 249.665970 K below 253 K"
+    },
+    {
+      "cycle": "2026120700",
+      "variable": "soil_temperature_layer1",
+      "field": "minimum",
+      "value": 251.465271,
+      "threshold": 253.0,
+      "units": "K",
+      "message": "soil_temperature_layer1 minimum 251.465271 K below 253 K"
+    },
     {
       "cycle": "2026120616",
       "variable": "soil_temperature_layer1",
@@ -367,101 +466,874 @@
       "threshold": 253.0,
       "units": "K",
       "message": "soil_temperature_layer1 minimum 248.406418 K below 253 K"
-    },
-    {
-      "cycle": "2026120312",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 249.007065,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 249.007065 K below 253 K"
-    },
-    {
-      "cycle": "2026120311",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 249.424133,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 249.424133 K below 253 K"
-    },
-    {
-      "cycle": "2026120310",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 249.845947,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 249.845947 K below 253 K"
-    },
-    {
-      "cycle": "2026120309",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 250.633911,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 250.633911 K below 253 K"
-    },
-    {
-      "cycle": "2026120308",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 251.232864,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 251.232864 K below 253 K"
-    },
-    {
-      "cycle": "2026120307",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 251.185928,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 251.185928 K below 253 K"
-    },
-    {
-      "cycle": "2026120306",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 251.657349,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 251.657349 K below 253 K"
-    },
-    {
-      "cycle": "2026120305",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 251.852448,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 251.852448 K below 253 K"
-    },
-    {
-      "cycle": "2026120304",
-      "variable": "soil_temperature_layer1",
-      "field": "minimum",
-      "value": 252.602158,
-      "threshold": 253.0,
-      "units": "K",
-      "message": "soil_temperature_layer1 minimum 252.602158 K below 253 K"
     }
   ],
   "cycles": [
     {
-      "cycle": "2026120700",
+      "cycle": "2026120712",
       "status": "unavailable",
       "reason": "report_missing",
       "variables": {}
     },
     {
-      "cycle": "2026120623",
+      "cycle": "2026120711",
       "status": "unavailable",
       "reason": "report_missing",
       "variables": {}
+    },
+    {
+      "source": "data/2026120710.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.078785,
+          "spread_percentile_10": 0.226099,
+          "spread_spatial_mean": 0.625241,
+          "spread_percentile_90": 1.089137,
+          "spread_percentile_99": 1.600061,
+          "minimum": 247.097061,
+          "maximum": 301.969666
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5.2e-05,
+          "spread_percentile_10": 8.6e-05,
+          "spread_spatial_mean": 0.000263,
+          "spread_percentile_90": 0.000543,
+          "spread_percentile_99": 0.001047,
+          "minimum": 9e-06,
+          "maximum": 0.019745
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000118,
+          "spread_percentile_10": 0.000348,
+          "spread_spatial_mean": 0.004751,
+          "spread_percentile_90": 0.012816,
+          "spread_percentile_99": 0.02606,
+          "minimum": 0.009593,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.027337,
+          "spread_percentile_10": 0.169544,
+          "spread_spatial_mean": 0.641571,
+          "spread_percentile_90": 1.158488,
+          "spread_percentile_99": 1.782219,
+          "minimum": 241.681213,
+          "maximum": 300.392426
+        }
+      },
+      "cycle": "2026120710",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120710",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 241.681213,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 241.681213 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120709.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.094955,
+          "spread_percentile_10": 0.2323,
+          "spread_spatial_mean": 0.660363,
+          "spread_percentile_90": 1.192338,
+          "spread_percentile_99": 1.973798,
+          "minimum": 245.091904,
+          "maximum": 301.563782
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5.1e-05,
+          "spread_percentile_10": 8.6e-05,
+          "spread_spatial_mean": 0.000292,
+          "spread_percentile_90": 0.000626,
+          "spread_percentile_99": 0.001168,
+          "minimum": 7e-06,
+          "maximum": 0.019813
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 9e-05,
+          "spread_percentile_10": 0.000288,
+          "spread_spatial_mean": 0.004744,
+          "spread_percentile_90": 0.013283,
+          "spread_percentile_99": 0.02606,
+          "minimum": 0.009596,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.036487,
+          "spread_percentile_10": 0.176581,
+          "spread_spatial_mean": 0.670324,
+          "spread_percentile_90": 1.248557,
+          "spread_percentile_99": 2.02015,
+          "minimum": 241.63533,
+          "maximum": 300.017639
+        }
+      },
+      "cycle": "2026120709",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120709",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 241.63533,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 241.635330 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120708.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.051512,
+          "spread_percentile_10": 0.152043,
+          "spread_spatial_mean": 0.476449,
+          "spread_percentile_90": 0.926373,
+          "spread_percentile_99": 1.703883,
+          "minimum": 247.59491,
+          "maximum": 302.743591
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5e-05,
+          "spread_percentile_10": 7.9e-05,
+          "spread_spatial_mean": 0.000196,
+          "spread_percentile_90": 0.000342,
+          "spread_percentile_99": 0.00094,
+          "minimum": 5e-06,
+          "maximum": 0.019804
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000211,
+          "spread_percentile_10": 0.000625,
+          "spread_spatial_mean": 0.00539,
+          "spread_percentile_90": 0.012991,
+          "spread_percentile_99": 0.026816,
+          "minimum": 0.00201,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.015272,
+          "spread_percentile_10": 0.098034,
+          "spread_spatial_mean": 0.504357,
+          "spread_percentile_90": 1.06138,
+          "spread_percentile_99": 2.110767,
+          "minimum": 243.171555,
+          "maximum": 301.7547
+        }
+      },
+      "cycle": "2026120708",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120708",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 243.171555,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 243.171555 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120707.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.055571,
+          "spread_percentile_10": 0.156567,
+          "spread_spatial_mean": 0.468431,
+          "spread_percentile_90": 0.898755,
+          "spread_percentile_99": 1.634364,
+          "minimum": 248.042755,
+          "maximum": 302.051666
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5.2e-05,
+          "spread_percentile_10": 8.1e-05,
+          "spread_spatial_mean": 0.000202,
+          "spread_percentile_90": 0.000359,
+          "spread_percentile_99": 0.000976,
+          "minimum": 6e-06,
+          "maximum": 0.019632
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.00021,
+          "spread_percentile_10": 0.000619,
+          "spread_spatial_mean": 0.005448,
+          "spread_percentile_90": 0.013229,
+          "spread_percentile_99": 0.027684,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.017631,
+          "spread_percentile_10": 0.102821,
+          "spread_spatial_mean": 0.493597,
+          "spread_percentile_90": 1.022407,
+          "spread_percentile_99": 2.032987,
+          "minimum": 242.800751,
+          "maximum": 301.086243
+        }
+      },
+      "cycle": "2026120707",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120707",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 242.800751,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 242.800751 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120706.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.058164,
+          "spread_percentile_10": 0.160873,
+          "spread_spatial_mean": 0.461325,
+          "spread_percentile_90": 0.874582,
+          "spread_percentile_99": 1.580953,
+          "minimum": 247.912125,
+          "maximum": 302.08847
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5.3e-05,
+          "spread_percentile_10": 8.3e-05,
+          "spread_spatial_mean": 0.000211,
+          "spread_percentile_90": 0.000379,
+          "spread_percentile_99": 0.001032,
+          "minimum": 6e-06,
+          "maximum": 0.019753
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000212,
+          "spread_percentile_10": 0.000613,
+          "spread_spatial_mean": 0.00548,
+          "spread_percentile_90": 0.013418,
+          "spread_percentile_99": 0.027706,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.019428,
+          "spread_percentile_10": 0.107319,
+          "spread_spatial_mean": 0.482938,
+          "spread_percentile_90": 0.991618,
+          "spread_percentile_99": 1.949606,
+          "minimum": 243.787018,
+          "maximum": 301.219788
+        }
+      },
+      "cycle": "2026120706",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120706",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 243.787018,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 243.787018 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120705.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.061881,
+          "spread_percentile_10": 0.165292,
+          "spread_spatial_mean": 0.453671,
+          "spread_percentile_90": 0.848811,
+          "spread_percentile_99": 1.506352,
+          "minimum": 248.191345,
+          "maximum": 302.125793
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5.5e-05,
+          "spread_percentile_10": 8.6e-05,
+          "spread_spatial_mean": 0.000218,
+          "spread_percentile_90": 0.000396,
+          "spread_percentile_99": 0.001066,
+          "minimum": 7e-06,
+          "maximum": 0.019976
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000212,
+          "spread_percentile_10": 0.000605,
+          "spread_spatial_mean": 0.005523,
+          "spread_percentile_90": 0.01358,
+          "spread_percentile_99": 0.027912,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.020809,
+          "spread_percentile_10": 0.109228,
+          "spread_spatial_mean": 0.473698,
+          "spread_percentile_90": 0.965106,
+          "spread_percentile_99": 1.849468,
+          "minimum": 244.69342,
+          "maximum": 301.349518
+        }
+      },
+      "cycle": "2026120705",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120705",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 244.69342,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 244.693420 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120704.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.065878,
+          "spread_percentile_10": 0.170737,
+          "spread_spatial_mean": 0.447599,
+          "spread_percentile_90": 0.825926,
+          "spread_percentile_99": 1.451276,
+          "minimum": 248.823349,
+          "maximum": 302.197876
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5.7e-05,
+          "spread_percentile_10": 8.9e-05,
+          "spread_spatial_mean": 0.000225,
+          "spread_percentile_90": 0.000409,
+          "spread_percentile_99": 0.001081,
+          "minimum": 8e-06,
+          "maximum": 0.019883
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000212,
+          "spread_percentile_10": 0.000597,
+          "spread_spatial_mean": 0.005559,
+          "spread_percentile_90": 0.01371,
+          "spread_percentile_99": 0.028607,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.022,
+          "spread_percentile_10": 0.114597,
+          "spread_spatial_mean": 0.464793,
+          "spread_percentile_90": 0.931439,
+          "spread_percentile_99": 1.753393,
+          "minimum": 245.707947,
+          "maximum": 301.082855
+        }
+      },
+      "cycle": "2026120704",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120704",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 245.707947,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 245.707947 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120703.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.07152,
+          "spread_percentile_10": 0.177896,
+          "spread_spatial_mean": 0.445251,
+          "spread_percentile_90": 0.802311,
+          "spread_percentile_99": 1.386486,
+          "minimum": 249.261597,
+          "maximum": 302.499969
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 5.9e-05,
+          "spread_percentile_10": 9.3e-05,
+          "spread_spatial_mean": 0.000234,
+          "spread_percentile_90": 0.000428,
+          "spread_percentile_99": 0.001081,
+          "minimum": 1.2e-05,
+          "maximum": 0.020359
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000213,
+          "spread_percentile_10": 0.000584,
+          "spread_spatial_mean": 0.00561,
+          "spread_percentile_90": 0.01392,
+          "spread_percentile_99": 0.028915,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.023993,
+          "spread_percentile_10": 0.122686,
+          "spread_spatial_mean": 0.460672,
+          "spread_percentile_90": 0.899187,
+          "spread_percentile_99": 1.715249,
+          "minimum": 245.986115,
+          "maximum": 301.89975
+        }
+      },
+      "cycle": "2026120703",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120703",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 245.986115,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 245.986115 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120702.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.079193,
+          "spread_percentile_10": 0.185309,
+          "spread_spatial_mean": 0.444665,
+          "spread_percentile_90": 0.779203,
+          "spread_percentile_99": 1.324134,
+          "minimum": 249.80069,
+          "maximum": 302.565857
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 6.2e-05,
+          "spread_percentile_10": 9.8e-05,
+          "spread_spatial_mean": 0.000245,
+          "spread_percentile_90": 0.000451,
+          "spread_percentile_99": 0.001109,
+          "minimum": 1.2e-05,
+          "maximum": 0.020287
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000211,
+          "spread_percentile_10": 0.000569,
+          "spread_spatial_mean": 0.005626,
+          "spread_percentile_90": 0.014099,
+          "spread_percentile_99": 0.0282,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.025921,
+          "spread_percentile_10": 0.129752,
+          "spread_spatial_mean": 0.45759,
+          "spread_percentile_90": 0.86043,
+          "spread_percentile_99": 1.675447,
+          "minimum": 247.832367,
+          "maximum": 301.936096
+        }
+      },
+      "cycle": "2026120702",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120702",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 247.832367,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 247.832367 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120701.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.091269,
+          "spread_percentile_10": 0.196812,
+          "spread_spatial_mean": 0.450962,
+          "spread_percentile_90": 0.763323,
+          "spread_percentile_99": 1.261649,
+          "minimum": 250.796326,
+          "maximum": 303.207947
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 6.5e-05,
+          "spread_percentile_10": 0.000102,
+          "spread_spatial_mean": 0.00026,
+          "spread_percentile_90": 0.000483,
+          "spread_percentile_99": 0.001172,
+          "minimum": 1.5e-05,
+          "maximum": 0.020296
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000206,
+          "spread_percentile_10": 0.000549,
+          "spread_spatial_mean": 0.005647,
+          "spread_percentile_90": 0.014222,
+          "spread_percentile_99": 0.027868,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.029544,
+          "spread_percentile_10": 0.141177,
+          "spread_spatial_mean": 0.458156,
+          "spread_percentile_90": 0.833505,
+          "spread_percentile_99": 1.579894,
+          "minimum": 249.66597,
+          "maximum": 302.437256
+        }
+      },
+      "cycle": "2026120701",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120701",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 249.66597,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 249.665970 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120700.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.10609,
+          "spread_percentile_10": 0.211545,
+          "spread_spatial_mean": 0.464448,
+          "spread_percentile_90": 0.765596,
+          "spread_percentile_99": 1.215329,
+          "minimum": 252.503479,
+          "maximum": 303.487213
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 6.7e-05,
+          "spread_percentile_10": 0.000106,
+          "spread_spatial_mean": 0.000275,
+          "spread_percentile_90": 0.00052,
+          "spread_percentile_99": 0.001205,
+          "minimum": 1.3e-05,
+          "maximum": 0.020718
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000203,
+          "spread_percentile_10": 0.000527,
+          "spread_spatial_mean": 0.005704,
+          "spread_percentile_90": 0.014534,
+          "spread_percentile_99": 0.028233,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.03442,
+          "spread_percentile_10": 0.160141,
+          "spread_spatial_mean": 0.463535,
+          "spread_percentile_90": 0.818316,
+          "spread_percentile_99": 1.452946,
+          "minimum": 251.465271,
+          "maximum": 302.864929
+        }
+      },
+      "cycle": "2026120700",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": [
+        {
+          "cycle": "2026120700",
+          "variable": "soil_temperature_layer1",
+          "field": "minimum",
+          "value": 251.465271,
+          "threshold": 253.0,
+          "units": "K",
+          "message": "soil_temperature_layer1 minimum 251.465271 K below 253 K"
+        }
+      ]
+    },
+    {
+      "source": "data/2026120623.txt",
+      "variables": {
+        "temperature_2m": {
+          "variable": "t2m",
+          "long_name": "2-meter temperature",
+          "units": "K",
+          "spread_percentile_1": 0.129791,
+          "spread_percentile_10": 0.232857,
+          "spread_spatial_mean": 0.490807,
+          "spread_percentile_90": 0.805479,
+          "spread_percentile_99": 1.220298,
+          "minimum": 253.015854,
+          "maximum": 305.012878
+        },
+        "specific_humidity_2m": {
+          "variable": "q2",
+          "long_name": "2-meter specific humidity",
+          "units": "kg kg^{-1}",
+          "spread_percentile_1": 6.5e-05,
+          "spread_percentile_10": 0.00011,
+          "spread_spatial_mean": 0.000292,
+          "spread_percentile_90": 0.000563,
+          "spread_percentile_99": 0.001245,
+          "minimum": 5.7e-05,
+          "maximum": 0.02111
+        },
+        "soil_moisture_layer1": {
+          "variable": "smois",
+          "long_name": "Soil moisture (layer 1)",
+          "units": "m^3 m^{-3}",
+          "spread_percentile_1": 0.000195,
+          "spread_percentile_10": 0.000492,
+          "spread_spatial_mean": 0.005834,
+          "spread_percentile_90": 0.015161,
+          "spread_percentile_99": 0.029069,
+          "minimum": 0.002,
+          "maximum": 0.492
+        },
+        "soil_temperature_layer1": {
+          "variable": "tslb",
+          "long_name": "Soil temperature (layer 1)",
+          "units": "K",
+          "spread_percentile_1": 0.046524,
+          "spread_percentile_10": 0.186228,
+          "spread_spatial_mean": 0.474422,
+          "spread_percentile_90": 0.822981,
+          "spread_percentile_99": 1.319471,
+          "minimum": 255.324875,
+          "maximum": 304.734344
+        }
+      },
+      "cycle": "2026120623",
+      "members": 30,
+      "files_processed": 30,
+      "spread_ddof": 1,
+      "total_grid_cells": 2341818,
+      "land_grid_cells": 1461560,
+      "ocean_grid_cells": 880258,
+      "status": "available",
+      "alerts": []
     },
     {
       "source": "data/2026120622.txt",
@@ -5946,840 +6818,6 @@
           "message": "soil_temperature_layer1 minimum 248.406418 K below 253 K"
         }
       ]
-    },
-    {
-      "source": "data/2026120312.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.132479,
-          "spread_percentile_10": 0.244621,
-          "spread_spatial_mean": 0.513191,
-          "spread_percentile_90": 0.836706,
-          "spread_percentile_99": 1.274387,
-          "minimum": 253.241074,
-          "maximum": 302.232544
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 5.3e-05,
-          "spread_percentile_10": 9.1e-05,
-          "spread_spatial_mean": 0.000245,
-          "spread_percentile_90": 0.000467,
-          "spread_percentile_99": 0.000873,
-          "minimum": 6.7e-05,
-          "maximum": 0.021563
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.0001,
-          "spread_percentile_10": 0.000388,
-          "spread_spatial_mean": 0.006212,
-          "spread_percentile_90": 0.019169,
-          "spread_percentile_99": 0.037864,
-          "minimum": 0.012171,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.048846,
-          "spread_percentile_10": 0.223007,
-          "spread_spatial_mean": 0.559784,
-          "spread_percentile_90": 0.975286,
-          "spread_percentile_99": 1.485196,
-          "minimum": 249.007065,
-          "maximum": 304.431396
-        }
-      },
-      "cycle": "2026120312",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120312",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 249.007065,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 249.007065 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120311.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.1274,
-          "spread_percentile_10": 0.253666,
-          "spread_spatial_mean": 0.532168,
-          "spread_percentile_90": 0.859947,
-          "spread_percentile_99": 1.273838,
-          "minimum": 254.334473,
-          "maximum": 301.298737
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 5.1e-05,
-          "spread_percentile_10": 9.1e-05,
-          "spread_spatial_mean": 0.000258,
-          "spread_percentile_90": 0.000494,
-          "spread_percentile_99": 0.000908,
-          "minimum": 4e-06,
-          "maximum": 0.021161
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 9.2e-05,
-          "spread_percentile_10": 0.000359,
-          "spread_spatial_mean": 0.005961,
-          "spread_percentile_90": 0.01889,
-          "spread_percentile_99": 0.03706,
-          "minimum": 0.009254,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.034608,
-          "spread_percentile_10": 0.234445,
-          "spread_spatial_mean": 0.582121,
-          "spread_percentile_90": 1.004696,
-          "spread_percentile_99": 1.464542,
-          "minimum": 249.424133,
-          "maximum": 301.283051
-        }
-      },
-      "cycle": "2026120311",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120311",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 249.424133,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 249.424133 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120310.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.13349,
-          "spread_percentile_10": 0.257361,
-          "spread_spatial_mean": 0.54725,
-          "spread_percentile_90": 0.880282,
-          "spread_percentile_99": 1.297539,
-          "minimum": 255.436493,
-          "maximum": 300.611877
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 5.2e-05,
-          "spread_percentile_10": 9.3e-05,
-          "spread_spatial_mean": 0.000271,
-          "spread_percentile_90": 0.00053,
-          "spread_percentile_99": 0.000911,
-          "minimum": 1.3e-05,
-          "maximum": 0.021038
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 8.2e-05,
-          "spread_percentile_10": 0.000325,
-          "spread_spatial_mean": 0.005782,
-          "spread_percentile_90": 0.018596,
-          "spread_percentile_99": 0.037704,
-          "minimum": 0.008234,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.033603,
-          "spread_percentile_10": 0.24111,
-          "spread_spatial_mean": 0.595802,
-          "spread_percentile_90": 1.013518,
-          "spread_percentile_99": 1.464673,
-          "minimum": 249.845947,
-          "maximum": 300.310638
-        }
-      },
-      "cycle": "2026120310",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120310",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 249.845947,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 249.845947 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120309.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.138194,
-          "spread_percentile_10": 0.255332,
-          "spread_spatial_mean": 0.557226,
-          "spread_percentile_90": 0.908333,
-          "spread_percentile_99": 1.340493,
-          "minimum": 254.837555,
-          "maximum": 300.669434
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 5.3e-05,
-          "spread_percentile_10": 9.1e-05,
-          "spread_spatial_mean": 0.000282,
-          "spread_percentile_90": 0.00056,
-          "spread_percentile_99": 0.000934,
-          "minimum": 1.2e-05,
-          "maximum": 0.020858
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 6.8e-05,
-          "spread_percentile_10": 0.000282,
-          "spread_spatial_mean": 0.005505,
-          "spread_percentile_90": 0.018066,
-          "spread_percentile_99": 0.038892,
-          "minimum": 0.007778,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.042369,
-          "spread_percentile_10": 0.239933,
-          "spread_spatial_mean": 0.606065,
-          "spread_percentile_90": 1.044247,
-          "spread_percentile_99": 1.511431,
-          "minimum": 250.633911,
-          "maximum": 300.32309
-        }
-      },
-      "cycle": "2026120309",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120309",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 250.633911,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 250.633911 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120308.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.10641,
-          "spread_percentile_10": 0.204694,
-          "spread_spatial_mean": 0.46509,
-          "spread_percentile_90": 0.782552,
-          "spread_percentile_99": 1.387762,
-          "minimum": 251.538254,
-          "maximum": 301.217102
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 4.6e-05,
-          "spread_percentile_10": 8.3e-05,
-          "spread_spatial_mean": 0.000223,
-          "spread_percentile_90": 0.000415,
-          "spread_percentile_99": 0.000845,
-          "minimum": 4.5e-05,
-          "maximum": 0.020562
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000167,
-          "spread_percentile_10": 0.000426,
-          "spread_spatial_mean": 0.005043,
-          "spread_percentile_90": 0.014145,
-          "spread_percentile_99": 0.032978,
-          "minimum": 0.00513,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.012965,
-          "spread_percentile_10": 0.159289,
-          "spread_spatial_mean": 0.508706,
-          "spread_percentile_90": 0.931356,
-          "spread_percentile_99": 1.466173,
-          "minimum": 251.232864,
-          "maximum": 300.548859
-        }
-      },
-      "cycle": "2026120308",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120308",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 251.232864,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 251.232864 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120307.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.103319,
-          "spread_percentile_10": 0.206569,
-          "spread_spatial_mean": 0.467043,
-          "spread_percentile_90": 0.776748,
-          "spread_percentile_99": 1.380891,
-          "minimum": 252.706711,
-          "maximum": 300.865997
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 4.6e-05,
-          "spread_percentile_10": 8.6e-05,
-          "spread_spatial_mean": 0.000228,
-          "spread_percentile_90": 0.000425,
-          "spread_percentile_99": 0.000855,
-          "minimum": 5e-05,
-          "maximum": 0.020633
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000165,
-          "spread_percentile_10": 0.000414,
-          "spread_spatial_mean": 0.004948,
-          "spread_percentile_90": 0.014022,
-          "spread_percentile_99": 0.033326,
-          "minimum": 0.005111,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.013339,
-          "spread_percentile_10": 0.156148,
-          "spread_spatial_mean": 0.512008,
-          "spread_percentile_90": 0.931061,
-          "spread_percentile_99": 1.466343,
-          "minimum": 251.185928,
-          "maximum": 300.550446
-        }
-      },
-      "cycle": "2026120307",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120307",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 251.185928,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 251.185928 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120306.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.100442,
-          "spread_percentile_10": 0.209297,
-          "spread_spatial_mean": 0.46867,
-          "spread_percentile_90": 0.772111,
-          "spread_percentile_99": 1.34286,
-          "minimum": 252.325211,
-          "maximum": 300.868317
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 4.6e-05,
-          "spread_percentile_10": 8.8e-05,
-          "spread_spatial_mean": 0.000234,
-          "spread_percentile_90": 0.00044,
-          "spread_percentile_99": 0.000859,
-          "minimum": 2.9e-05,
-          "maximum": 0.020517
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000165,
-          "spread_percentile_10": 0.000411,
-          "spread_spatial_mean": 0.004879,
-          "spread_percentile_90": 0.014011,
-          "spread_percentile_99": 0.033646,
-          "minimum": 0.005113,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.015326,
-          "spread_percentile_10": 0.157619,
-          "spread_spatial_mean": 0.515797,
-          "spread_percentile_90": 0.933006,
-          "spread_percentile_99": 1.458351,
-          "minimum": 251.657349,
-          "maximum": 300.561859
-        }
-      },
-      "cycle": "2026120306",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120306",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 251.657349,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 251.657349 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120305.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.097762,
-          "spread_percentile_10": 0.216261,
-          "spread_spatial_mean": 0.4712,
-          "spread_percentile_90": 0.769036,
-          "spread_percentile_99": 1.304348,
-          "minimum": 253.197693,
-          "maximum": 300.830475
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 4.7e-05,
-          "spread_percentile_10": 9e-05,
-          "spread_spatial_mean": 0.000241,
-          "spread_percentile_90": 0.000454,
-          "spread_percentile_99": 0.000864,
-          "minimum": 6.5e-05,
-          "maximum": 0.020586
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000167,
-          "spread_percentile_10": 0.000407,
-          "spread_spatial_mean": 0.004773,
-          "spread_percentile_90": 0.013961,
-          "spread_percentile_99": 0.033582,
-          "minimum": 0.005122,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.016567,
-          "spread_percentile_10": 0.164602,
-          "spread_spatial_mean": 0.517583,
-          "spread_percentile_90": 0.924453,
-          "spread_percentile_99": 1.443517,
-          "minimum": 251.852448,
-          "maximum": 300.535309
-        }
-      },
-      "cycle": "2026120305",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120305",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 251.852448,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 251.852448 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120304.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.097371,
-          "spread_percentile_10": 0.222924,
-          "spread_spatial_mean": 0.474572,
-          "spread_percentile_90": 0.763383,
-          "spread_percentile_99": 1.270483,
-          "minimum": 253.375778,
-          "maximum": 300.721893
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 4.9e-05,
-          "spread_percentile_10": 9.3e-05,
-          "spread_spatial_mean": 0.000248,
-          "spread_percentile_90": 0.000469,
-          "spread_percentile_99": 0.000872,
-          "minimum": 0.000129,
-          "maximum": 0.020703
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000168,
-          "spread_percentile_10": 0.000402,
-          "spread_spatial_mean": 0.004634,
-          "spread_percentile_90": 0.013878,
-          "spread_percentile_99": 0.033316,
-          "minimum": 0.002882,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.017951,
-          "spread_percentile_10": 0.176029,
-          "spread_spatial_mean": 0.518913,
-          "spread_percentile_90": 0.909671,
-          "spread_percentile_99": 1.405515,
-          "minimum": 252.602158,
-          "maximum": 300.432281
-        }
-      },
-      "cycle": "2026120304",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": [
-        {
-          "cycle": "2026120304",
-          "variable": "soil_temperature_layer1",
-          "field": "minimum",
-          "value": 252.602158,
-          "threshold": 253.0,
-          "units": "K",
-          "message": "soil_temperature_layer1 minimum 252.602158 K below 253 K"
-        }
-      ]
-    },
-    {
-      "source": "data/2026120303.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.097438,
-          "spread_percentile_10": 0.233173,
-          "spread_spatial_mean": 0.48339,
-          "spread_percentile_90": 0.764104,
-          "spread_percentile_99": 1.242246,
-          "minimum": 253.65712,
-          "maximum": 300.789886
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 5.2e-05,
-          "spread_percentile_10": 9.7e-05,
-          "spread_spatial_mean": 0.00026,
-          "spread_percentile_90": 0.000493,
-          "spread_percentile_99": 0.000917,
-          "minimum": 0.000107,
-          "maximum": 0.020616
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000171,
-          "spread_percentile_10": 0.000397,
-          "spread_spatial_mean": 0.004592,
-          "spread_percentile_90": 0.014001,
-          "spread_percentile_99": 0.03408,
-          "minimum": 0.002341,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.017058,
-          "spread_percentile_10": 0.192696,
-          "spread_spatial_mean": 0.526398,
-          "spread_percentile_90": 0.905172,
-          "spread_percentile_99": 1.385552,
-          "minimum": 253.717957,
-          "maximum": 300.496094
-        }
-      },
-      "cycle": "2026120303",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": []
-    },
-    {
-      "source": "data/2026120302.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.096667,
-          "spread_percentile_10": 0.242952,
-          "spread_spatial_mean": 0.494385,
-          "spread_percentile_90": 0.766866,
-          "spread_percentile_99": 1.250056,
-          "minimum": 254.285324,
-          "maximum": 300.854675
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 5.6e-05,
-          "spread_percentile_10": 0.000101,
-          "spread_spatial_mean": 0.000272,
-          "spread_percentile_90": 0.000511,
-          "spread_percentile_99": 0.000954,
-          "minimum": 0.00012,
-          "maximum": 0.020625
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000173,
-          "spread_percentile_10": 0.000394,
-          "spread_spatial_mean": 0.004615,
-          "spread_percentile_90": 0.014391,
-          "spread_percentile_99": 0.035803,
-          "minimum": 0.002299,
-          "maximum": 0.484404
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.01859,
-          "spread_percentile_10": 0.207296,
-          "spread_spatial_mean": 0.532999,
-          "spread_percentile_90": 0.896079,
-          "spread_percentile_99": 1.377768,
-          "minimum": 255.029968,
-          "maximum": 300.554382
-        }
-      },
-      "cycle": "2026120302",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": []
-    },
-    {
-      "source": "data/2026120301.txt",
-      "variables": {
-        "temperature_2m": {
-          "variable": "t2m",
-          "long_name": "2-meter temperature",
-          "units": "K",
-          "spread_percentile_1": 0.098402,
-          "spread_percentile_10": 0.251297,
-          "spread_spatial_mean": 0.504915,
-          "spread_percentile_90": 0.769601,
-          "spread_percentile_99": 1.228163,
-          "minimum": 255.237152,
-          "maximum": 300.823517
-        },
-        "specific_humidity_2m": {
-          "variable": "q2",
-          "long_name": "2-meter specific humidity",
-          "units": "kg kg^{-1}",
-          "spread_percentile_1": 5.9e-05,
-          "spread_percentile_10": 0.000105,
-          "spread_spatial_mean": 0.000283,
-          "spread_percentile_90": 0.000532,
-          "spread_percentile_99": 0.000978,
-          "minimum": 0.000172,
-          "maximum": 0.020668
-        },
-        "soil_moisture_layer1": {
-          "variable": "smois",
-          "long_name": "Soil moisture (layer 1)",
-          "units": "m^3 m^{-3}",
-          "spread_percentile_1": 0.000176,
-          "spread_percentile_10": 0.000392,
-          "spread_spatial_mean": 0.00465,
-          "spread_percentile_90": 0.014769,
-          "spread_percentile_99": 0.037683,
-          "minimum": 0.0023,
-          "maximum": 0.492
-        },
-        "soil_temperature_layer1": {
-          "variable": "tslb",
-          "long_name": "Soil temperature (layer 1)",
-          "units": "K",
-          "spread_percentile_1": 0.019134,
-          "spread_percentile_10": 0.221061,
-          "spread_spatial_mean": 0.53811,
-          "spread_percentile_90": 0.879806,
-          "spread_percentile_99": 1.328412,
-          "minimum": 256.459106,
-          "maximum": 300.848694
-        }
-      },
-      "cycle": "2026120301",
-      "members": 30,
-      "files_processed": 30,
-      "spread_ddof": 1,
-      "total_grid_cells": 2341818,
-      "land_grid_cells": 1461560,
-      "ocean_grid_cells": 880258,
-      "status": "available",
-      "alerts": []
     }
   ]
 }
