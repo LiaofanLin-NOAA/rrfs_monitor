@@ -1,14 +1,14 @@
 ================================================================================
 RRFSv2X Ensemble Forecast Monitor
 ================================================================================
-Current UTC time: 2026-12-17 12:01:26 UTC
+Current UTC time: 2026-12-18 12:01:27 UTC
 Lookback cycles: 24
 Ensemble members: 30
 Expected files per member: 1
 File pattern: mpasout*
 
 ================================================================================
-Cycle: 2026121712
+Cycle: 2026121812
 ================================================================================
 mem001: MISSING (directory not found)
 mem002: MISSING (directory not found)
@@ -49,7 +49,7 @@ Summary:
 Processing cycle: SKIPPED (30 complete members required)
 
 ================================================================================
-Cycle: 2026121711
+Cycle: 2026121811
 ================================================================================
 mem001: MISSING (directory not found)
 mem002: MISSING (directory not found)
@@ -90,7 +90,7 @@ Summary:
 Processing cycle: SKIPPED (30 complete members required)
 
 ================================================================================
-Cycle: 2026121710
+Cycle: 2026121810
 ================================================================================
 mem001: MISSING (directory not found)
 mem002: MISSING (directory not found)
@@ -131,7 +131,7 @@ Summary:
 Processing cycle: SKIPPED (30 complete members required)
 
 ================================================================================
-Cycle: 2026121709
+Cycle: 2026121809
 ================================================================================
 mem001: MISSING (directory not found)
 mem002: MISSING (directory not found)
@@ -172,823 +172,823 @@ Summary:
 Processing cycle: SKIPPED (30 complete members required)
 
 ================================================================================
-Cycle: 2026121708
+Cycle: 2026121808
 ================================================================================
-mem001: OK (mpasout.2026-12-17_09.00.00.nc)
-mem002: OK (mpasout.2026-12-17_09.00.00.nc)
-mem003: OK (mpasout.2026-12-17_09.00.00.nc)
-mem004: OK (mpasout.2026-12-17_09.00.00.nc)
-mem005: OK (mpasout.2026-12-17_09.00.00.nc)
-mem006: OK (mpasout.2026-12-17_09.00.00.nc)
-mem007: OK (mpasout.2026-12-17_09.00.00.nc)
-mem008: OK (mpasout.2026-12-17_09.00.00.nc)
-mem009: OK (mpasout.2026-12-17_09.00.00.nc)
-mem010: OK (mpasout.2026-12-17_09.00.00.nc)
-mem011: OK (mpasout.2026-12-17_09.00.00.nc)
-mem012: OK (mpasout.2026-12-17_09.00.00.nc)
-mem013: OK (mpasout.2026-12-17_09.00.00.nc)
-mem014: OK (mpasout.2026-12-17_09.00.00.nc)
-mem015: OK (mpasout.2026-12-17_09.00.00.nc)
-mem016: OK (mpasout.2026-12-17_09.00.00.nc)
-mem017: OK (mpasout.2026-12-17_09.00.00.nc)
-mem018: OK (mpasout.2026-12-17_09.00.00.nc)
-mem019: OK (mpasout.2026-12-17_09.00.00.nc)
-mem020: OK (mpasout.2026-12-17_09.00.00.nc)
-mem021: OK (mpasout.2026-12-17_09.00.00.nc)
-mem022: OK (mpasout.2026-12-17_09.00.00.nc)
-mem023: OK (mpasout.2026-12-17_09.00.00.nc)
-mem024: OK (mpasout.2026-12-17_09.00.00.nc)
-mem025: OK (mpasout.2026-12-17_09.00.00.nc)
-mem026: OK (mpasout.2026-12-17_09.00.00.nc)
-mem027: OK (mpasout.2026-12-17_09.00.00.nc)
-mem028: OK (mpasout.2026-12-17_09.00.00.nc)
-mem029: OK (mpasout.2026-12-17_09.00.00.nc)
-mem030: OK (mpasout.2026-12-17_09.00.00.nc)
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121807
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121806
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121805
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121804
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121803
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121802
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121801
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121800
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121723
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121722
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121721
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121720
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121719
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121718
+================================================================================
+mem001: MISSING (directory not found)
+mem002: MISSING (directory not found)
+mem003: MISSING (directory not found)
+mem004: MISSING (directory not found)
+mem005: MISSING (directory not found)
+mem006: MISSING (directory not found)
+mem007: MISSING (directory not found)
+mem008: MISSING (directory not found)
+mem009: MISSING (directory not found)
+mem010: MISSING (directory not found)
+mem011: MISSING (directory not found)
+mem012: MISSING (directory not found)
+mem013: MISSING (directory not found)
+mem014: MISSING (directory not found)
+mem015: MISSING (directory not found)
+mem016: MISSING (directory not found)
+mem017: MISSING (directory not found)
+mem018: MISSING (directory not found)
+mem019: MISSING (directory not found)
+mem020: MISSING (directory not found)
+mem021: MISSING (directory not found)
+mem022: MISSING (directory not found)
+mem023: MISSING (directory not found)
+mem024: MISSING (directory not found)
+mem025: MISSING (directory not found)
+mem026: MISSING (directory not found)
+mem027: MISSING (directory not found)
+mem028: MISSING (directory not found)
+mem029: MISSING (directory not found)
+mem030: MISSING (directory not found)
+
+Summary:
+  Complete members: 0/30
+  Status: INCOMPLETE
+  Incomplete members: mem001, mem002, mem003, mem004, mem005, mem006, mem007, mem008, mem009, mem010, mem011, mem012, mem013, mem014, mem015, mem016, mem017, mem018, mem019, mem020, mem021, mem022, mem023, mem024, mem025, mem026, mem027, mem028, mem029, mem030
+
+Processing cycle: SKIPPED (30 complete members required)
+
+================================================================================
+Cycle: 2026121717
+================================================================================
+mem001: OK (mpasout.2026-12-17_18.00.00.nc)
+mem002: OK (mpasout.2026-12-17_18.00.00.nc)
+mem003: OK (mpasout.2026-12-17_18.00.00.nc)
+mem004: OK (mpasout.2026-12-17_18.00.00.nc)
+mem005: OK (mpasout.2026-12-17_18.00.00.nc)
+mem006: OK (mpasout.2026-12-17_18.00.00.nc)
+mem007: OK (mpasout.2026-12-17_18.00.00.nc)
+mem008: OK (mpasout.2026-12-17_18.00.00.nc)
+mem009: OK (mpasout.2026-12-17_18.00.00.nc)
+mem010: OK (mpasout.2026-12-17_18.00.00.nc)
+mem011: OK (mpasout.2026-12-17_18.00.00.nc)
+mem012: OK (mpasout.2026-12-17_18.00.00.nc)
+mem013: OK (mpasout.2026-12-17_18.00.00.nc)
+mem014: OK (mpasout.2026-12-17_18.00.00.nc)
+mem015: OK (mpasout.2026-12-17_18.00.00.nc)
+mem016: OK (mpasout.2026-12-17_18.00.00.nc)
+mem017: OK (mpasout.2026-12-17_18.00.00.nc)
+mem018: OK (mpasout.2026-12-17_18.00.00.nc)
+mem019: OK (mpasout.2026-12-17_18.00.00.nc)
+mem020: OK (mpasout.2026-12-17_18.00.00.nc)
+mem021: OK (mpasout.2026-12-17_18.00.00.nc)
+mem022: OK (mpasout.2026-12-17_18.00.00.nc)
+mem023: OK (mpasout.2026-12-17_18.00.00.nc)
+mem024: OK (mpasout.2026-12-17_18.00.00.nc)
+mem025: OK (mpasout.2026-12-17_18.00.00.nc)
+mem026: OK (mpasout.2026-12-17_18.00.00.nc)
+mem027: OK (mpasout.2026-12-17_18.00.00.nc)
+mem028: OK (mpasout.2026-12-17_18.00.00.nc)
+mem029: OK (mpasout.2026-12-17_18.00.00.nc)
+mem030: OK (mpasout.2026-12-17_18.00.00.nc)
 
 Summary:
   Complete members: 30/30
   Status: COMPLETE
 
 Processing cycle:
-  SUCCESS: 2026121708.txt
+  SUCCESS: 2026121717.txt
 
 ================================================================================
-Cycle: 2026121707
+Cycle: 2026121716
 ================================================================================
-mem001: OK (mpasout.2026-12-17_08.00.00.nc)
-mem002: OK (mpasout.2026-12-17_08.00.00.nc)
-mem003: OK (mpasout.2026-12-17_08.00.00.nc)
-mem004: OK (mpasout.2026-12-17_08.00.00.nc)
-mem005: OK (mpasout.2026-12-17_08.00.00.nc)
-mem006: OK (mpasout.2026-12-17_08.00.00.nc)
-mem007: OK (mpasout.2026-12-17_08.00.00.nc)
-mem008: OK (mpasout.2026-12-17_08.00.00.nc)
-mem009: OK (mpasout.2026-12-17_08.00.00.nc)
-mem010: OK (mpasout.2026-12-17_08.00.00.nc)
-mem011: OK (mpasout.2026-12-17_08.00.00.nc)
-mem012: OK (mpasout.2026-12-17_08.00.00.nc)
-mem013: OK (mpasout.2026-12-17_08.00.00.nc)
-mem014: OK (mpasout.2026-12-17_08.00.00.nc)
-mem015: OK (mpasout.2026-12-17_08.00.00.nc)
-mem016: OK (mpasout.2026-12-17_08.00.00.nc)
-mem017: OK (mpasout.2026-12-17_08.00.00.nc)
-mem018: OK (mpasout.2026-12-17_08.00.00.nc)
-mem019: OK (mpasout.2026-12-17_08.00.00.nc)
-mem020: OK (mpasout.2026-12-17_08.00.00.nc)
-mem021: OK (mpasout.2026-12-17_08.00.00.nc)
-mem022: OK (mpasout.2026-12-17_08.00.00.nc)
-mem023: OK (mpasout.2026-12-17_08.00.00.nc)
-mem024: OK (mpasout.2026-12-17_08.00.00.nc)
-mem025: OK (mpasout.2026-12-17_08.00.00.nc)
-mem026: OK (mpasout.2026-12-17_08.00.00.nc)
-mem027: OK (mpasout.2026-12-17_08.00.00.nc)
-mem028: OK (mpasout.2026-12-17_08.00.00.nc)
-mem029: OK (mpasout.2026-12-17_08.00.00.nc)
-mem030: OK (mpasout.2026-12-17_08.00.00.nc)
+mem001: OK (mpasout.2026-12-17_17.00.00.nc)
+mem002: OK (mpasout.2026-12-17_17.00.00.nc)
+mem003: OK (mpasout.2026-12-17_17.00.00.nc)
+mem004: OK (mpasout.2026-12-17_17.00.00.nc)
+mem005: OK (mpasout.2026-12-17_17.00.00.nc)
+mem006: OK (mpasout.2026-12-17_17.00.00.nc)
+mem007: OK (mpasout.2026-12-17_17.00.00.nc)
+mem008: OK (mpasout.2026-12-17_17.00.00.nc)
+mem009: OK (mpasout.2026-12-17_17.00.00.nc)
+mem010: OK (mpasout.2026-12-17_17.00.00.nc)
+mem011: OK (mpasout.2026-12-17_17.00.00.nc)
+mem012: OK (mpasout.2026-12-17_17.00.00.nc)
+mem013: OK (mpasout.2026-12-17_17.00.00.nc)
+mem014: OK (mpasout.2026-12-17_17.00.00.nc)
+mem015: OK (mpasout.2026-12-17_17.00.00.nc)
+mem016: OK (mpasout.2026-12-17_17.00.00.nc)
+mem017: OK (mpasout.2026-12-17_17.00.00.nc)
+mem018: OK (mpasout.2026-12-17_17.00.00.nc)
+mem019: OK (mpasout.2026-12-17_17.00.00.nc)
+mem020: OK (mpasout.2026-12-17_17.00.00.nc)
+mem021: OK (mpasout.2026-12-17_17.00.00.nc)
+mem022: OK (mpasout.2026-12-17_17.00.00.nc)
+mem023: OK (mpasout.2026-12-17_17.00.00.nc)
+mem024: OK (mpasout.2026-12-17_17.00.00.nc)
+mem025: OK (mpasout.2026-12-17_17.00.00.nc)
+mem026: OK (mpasout.2026-12-17_17.00.00.nc)
+mem027: OK (mpasout.2026-12-17_17.00.00.nc)
+mem028: OK (mpasout.2026-12-17_17.00.00.nc)
+mem029: OK (mpasout.2026-12-17_17.00.00.nc)
+mem030: OK (mpasout.2026-12-17_17.00.00.nc)
 
 Summary:
   Complete members: 30/30
   Status: COMPLETE
 
 Processing cycle:
-  SUCCESS: 2026121707.txt
+  SUCCESS: 2026121716.txt
 
 ================================================================================
-Cycle: 2026121706
+Cycle: 2026121715
 ================================================================================
-mem001: OK (mpasout.2026-12-17_07.00.00.nc)
-mem002: OK (mpasout.2026-12-17_07.00.00.nc)
-mem003: OK (mpasout.2026-12-17_07.00.00.nc)
-mem004: OK (mpasout.2026-12-17_07.00.00.nc)
-mem005: OK (mpasout.2026-12-17_07.00.00.nc)
-mem006: OK (mpasout.2026-12-17_07.00.00.nc)
-mem007: OK (mpasout.2026-12-17_07.00.00.nc)
-mem008: OK (mpasout.2026-12-17_07.00.00.nc)
-mem009: OK (mpasout.2026-12-17_07.00.00.nc)
-mem010: OK (mpasout.2026-12-17_07.00.00.nc)
-mem011: OK (mpasout.2026-12-17_07.00.00.nc)
-mem012: OK (mpasout.2026-12-17_07.00.00.nc)
-mem013: OK (mpasout.2026-12-17_07.00.00.nc)
-mem014: OK (mpasout.2026-12-17_07.00.00.nc)
-mem015: OK (mpasout.2026-12-17_07.00.00.nc)
-mem016: OK (mpasout.2026-12-17_07.00.00.nc)
-mem017: OK (mpasout.2026-12-17_07.00.00.nc)
-mem018: OK (mpasout.2026-12-17_07.00.00.nc)
-mem019: OK (mpasout.2026-12-17_07.00.00.nc)
-mem020: OK (mpasout.2026-12-17_07.00.00.nc)
-mem021: OK (mpasout.2026-12-17_07.00.00.nc)
-mem022: OK (mpasout.2026-12-17_07.00.00.nc)
-mem023: OK (mpasout.2026-12-17_07.00.00.nc)
-mem024: OK (mpasout.2026-12-17_07.00.00.nc)
-mem025: OK (mpasout.2026-12-17_07.00.00.nc)
-mem026: OK (mpasout.2026-12-17_07.00.00.nc)
-mem027: OK (mpasout.2026-12-17_07.00.00.nc)
-mem028: OK (mpasout.2026-12-17_07.00.00.nc)
-mem029: OK (mpasout.2026-12-17_07.00.00.nc)
-mem030: OK (mpasout.2026-12-17_07.00.00.nc)
+mem001: OK (mpasout.2026-12-17_16.00.00.nc)
+mem002: OK (mpasout.2026-12-17_16.00.00.nc)
+mem003: OK (mpasout.2026-12-17_16.00.00.nc)
+mem004: OK (mpasout.2026-12-17_16.00.00.nc)
+mem005: OK (mpasout.2026-12-17_16.00.00.nc)
+mem006: OK (mpasout.2026-12-17_16.00.00.nc)
+mem007: OK (mpasout.2026-12-17_16.00.00.nc)
+mem008: OK (mpasout.2026-12-17_16.00.00.nc)
+mem009: OK (mpasout.2026-12-17_16.00.00.nc)
+mem010: OK (mpasout.2026-12-17_16.00.00.nc)
+mem011: OK (mpasout.2026-12-17_16.00.00.nc)
+mem012: OK (mpasout.2026-12-17_16.00.00.nc)
+mem013: OK (mpasout.2026-12-17_16.00.00.nc)
+mem014: OK (mpasout.2026-12-17_16.00.00.nc)
+mem015: OK (mpasout.2026-12-17_16.00.00.nc)
+mem016: OK (mpasout.2026-12-17_16.00.00.nc)
+mem017: OK (mpasout.2026-12-17_16.00.00.nc)
+mem018: OK (mpasout.2026-12-17_16.00.00.nc)
+mem019: OK (mpasout.2026-12-17_16.00.00.nc)
+mem020: OK (mpasout.2026-12-17_16.00.00.nc)
+mem021: OK (mpasout.2026-12-17_16.00.00.nc)
+mem022: OK (mpasout.2026-12-17_16.00.00.nc)
+mem023: OK (mpasout.2026-12-17_16.00.00.nc)
+mem024: OK (mpasout.2026-12-17_16.00.00.nc)
+mem025: OK (mpasout.2026-12-17_16.00.00.nc)
+mem026: OK (mpasout.2026-12-17_16.00.00.nc)
+mem027: OK (mpasout.2026-12-17_16.00.00.nc)
+mem028: OK (mpasout.2026-12-17_16.00.00.nc)
+mem029: OK (mpasout.2026-12-17_16.00.00.nc)
+mem030: OK (mpasout.2026-12-17_16.00.00.nc)
 
 Summary:
   Complete members: 30/30
   Status: COMPLETE
 
 Processing cycle:
-  SUCCESS: 2026121706.txt
+  SUCCESS: 2026121715.txt
 
 ================================================================================
-Cycle: 2026121705
+Cycle: 2026121714
 ================================================================================
-mem001: OK (mpasout.2026-12-17_06.00.00.nc)
-mem002: OK (mpasout.2026-12-17_06.00.00.nc)
-mem003: OK (mpasout.2026-12-17_06.00.00.nc)
-mem004: OK (mpasout.2026-12-17_06.00.00.nc)
-mem005: OK (mpasout.2026-12-17_06.00.00.nc)
-mem006: OK (mpasout.2026-12-17_06.00.00.nc)
-mem007: OK (mpasout.2026-12-17_06.00.00.nc)
-mem008: OK (mpasout.2026-12-17_06.00.00.nc)
-mem009: OK (mpasout.2026-12-17_06.00.00.nc)
-mem010: OK (mpasout.2026-12-17_06.00.00.nc)
-mem011: OK (mpasout.2026-12-17_06.00.00.nc)
-mem012: OK (mpasout.2026-12-17_06.00.00.nc)
-mem013: OK (mpasout.2026-12-17_06.00.00.nc)
-mem014: OK (mpasout.2026-12-17_06.00.00.nc)
-mem015: OK (mpasout.2026-12-17_06.00.00.nc)
-mem016: OK (mpasout.2026-12-17_06.00.00.nc)
-mem017: OK (mpasout.2026-12-17_06.00.00.nc)
-mem018: OK (mpasout.2026-12-17_06.00.00.nc)
-mem019: OK (mpasout.2026-12-17_06.00.00.nc)
-mem020: OK (mpasout.2026-12-17_06.00.00.nc)
-mem021: OK (mpasout.2026-12-17_06.00.00.nc)
-mem022: OK (mpasout.2026-12-17_06.00.00.nc)
-mem023: OK (mpasout.2026-12-17_06.00.00.nc)
-mem024: OK (mpasout.2026-12-17_06.00.00.nc)
-mem025: OK (mpasout.2026-12-17_06.00.00.nc)
-mem026: OK (mpasout.2026-12-17_06.00.00.nc)
-mem027: OK (mpasout.2026-12-17_06.00.00.nc)
-mem028: OK (mpasout.2026-12-17_06.00.00.nc)
-mem029: OK (mpasout.2026-12-17_06.00.00.nc)
-mem030: OK (mpasout.2026-12-17_06.00.00.nc)
+mem001: OK (mpasout.2026-12-17_15.00.00.nc)
+mem002: OK (mpasout.2026-12-17_15.00.00.nc)
+mem003: OK (mpasout.2026-12-17_15.00.00.nc)
+mem004: OK (mpasout.2026-12-17_15.00.00.nc)
+mem005: OK (mpasout.2026-12-17_15.00.00.nc)
+mem006: OK (mpasout.2026-12-17_15.00.00.nc)
+mem007: OK (mpasout.2026-12-17_15.00.00.nc)
+mem008: OK (mpasout.2026-12-17_15.00.00.nc)
+mem009: OK (mpasout.2026-12-17_15.00.00.nc)
+mem010: OK (mpasout.2026-12-17_15.00.00.nc)
+mem011: OK (mpasout.2026-12-17_15.00.00.nc)
+mem012: OK (mpasout.2026-12-17_15.00.00.nc)
+mem013: OK (mpasout.2026-12-17_15.00.00.nc)
+mem014: OK (mpasout.2026-12-17_15.00.00.nc)
+mem015: OK (mpasout.2026-12-17_15.00.00.nc)
+mem016: OK (mpasout.2026-12-17_15.00.00.nc)
+mem017: OK (mpasout.2026-12-17_15.00.00.nc)
+mem018: OK (mpasout.2026-12-17_15.00.00.nc)
+mem019: OK (mpasout.2026-12-17_15.00.00.nc)
+mem020: OK (mpasout.2026-12-17_15.00.00.nc)
+mem021: OK (mpasout.2026-12-17_15.00.00.nc)
+mem022: OK (mpasout.2026-12-17_15.00.00.nc)
+mem023: OK (mpasout.2026-12-17_15.00.00.nc)
+mem024: OK (mpasout.2026-12-17_15.00.00.nc)
+mem025: OK (mpasout.2026-12-17_15.00.00.nc)
+mem026: OK (mpasout.2026-12-17_15.00.00.nc)
+mem027: OK (mpasout.2026-12-17_15.00.00.nc)
+mem028: OK (mpasout.2026-12-17_15.00.00.nc)
+mem029: OK (mpasout.2026-12-17_15.00.00.nc)
+mem030: OK (mpasout.2026-12-17_15.00.00.nc)
 
 Summary:
   Complete members: 30/30
   Status: COMPLETE
 
 Processing cycle:
-  SUCCESS: 2026121705.txt
+  SUCCESS: 2026121714.txt
 
 ================================================================================
-Cycle: 2026121704
+Cycle: 2026121713
 ================================================================================
-mem001: OK (mpasout.2026-12-17_05.00.00.nc)
-mem002: OK (mpasout.2026-12-17_05.00.00.nc)
-mem003: OK (mpasout.2026-12-17_05.00.00.nc)
-mem004: OK (mpasout.2026-12-17_05.00.00.nc)
-mem005: OK (mpasout.2026-12-17_05.00.00.nc)
-mem006: OK (mpasout.2026-12-17_05.00.00.nc)
-mem007: OK (mpasout.2026-12-17_05.00.00.nc)
-mem008: OK (mpasout.2026-12-17_05.00.00.nc)
-mem009: OK (mpasout.2026-12-17_05.00.00.nc)
-mem010: OK (mpasout.2026-12-17_05.00.00.nc)
-mem011: OK (mpasout.2026-12-17_05.00.00.nc)
-mem012: OK (mpasout.2026-12-17_05.00.00.nc)
-mem013: OK (mpasout.2026-12-17_05.00.00.nc)
-mem014: OK (mpasout.2026-12-17_05.00.00.nc)
-mem015: OK (mpasout.2026-12-17_05.00.00.nc)
-mem016: OK (mpasout.2026-12-17_05.00.00.nc)
-mem017: OK (mpasout.2026-12-17_05.00.00.nc)
-mem018: OK (mpasout.2026-12-17_05.00.00.nc)
-mem019: OK (mpasout.2026-12-17_05.00.00.nc)
-mem020: OK (mpasout.2026-12-17_05.00.00.nc)
-mem021: OK (mpasout.2026-12-17_05.00.00.nc)
-mem022: OK (mpasout.2026-12-17_05.00.00.nc)
-mem023: OK (mpasout.2026-12-17_05.00.00.nc)
-mem024: OK (mpasout.2026-12-17_05.00.00.nc)
-mem025: OK (mpasout.2026-12-17_05.00.00.nc)
-mem026: OK (mpasout.2026-12-17_05.00.00.nc)
-mem027: OK (mpasout.2026-12-17_05.00.00.nc)
-mem028: OK (mpasout.2026-12-17_05.00.00.nc)
-mem029: OK (mpasout.2026-12-17_05.00.00.nc)
-mem030: OK (mpasout.2026-12-17_05.00.00.nc)
+mem001: OK (mpasout.2026-12-17_14.00.00.nc)
+mem002: OK (mpasout.2026-12-17_14.00.00.nc)
+mem003: OK (mpasout.2026-12-17_14.00.00.nc)
+mem004: OK (mpasout.2026-12-17_14.00.00.nc)
+mem005: OK (mpasout.2026-12-17_14.00.00.nc)
+mem006: OK (mpasout.2026-12-17_14.00.00.nc)
+mem007: OK (mpasout.2026-12-17_14.00.00.nc)
+mem008: OK (mpasout.2026-12-17_14.00.00.nc)
+mem009: OK (mpasout.2026-12-17_14.00.00.nc)
+mem010: OK (mpasout.2026-12-17_14.00.00.nc)
+mem011: OK (mpasout.2026-12-17_14.00.00.nc)
+mem012: OK (mpasout.2026-12-17_14.00.00.nc)
+mem013: OK (mpasout.2026-12-17_14.00.00.nc)
+mem014: OK (mpasout.2026-12-17_14.00.00.nc)
+mem015: OK (mpasout.2026-12-17_14.00.00.nc)
+mem016: OK (mpasout.2026-12-17_14.00.00.nc)
+mem017: OK (mpasout.2026-12-17_14.00.00.nc)
+mem018: OK (mpasout.2026-12-17_14.00.00.nc)
+mem019: OK (mpasout.2026-12-17_14.00.00.nc)
+mem020: OK (mpasout.2026-12-17_14.00.00.nc)
+mem021: OK (mpasout.2026-12-17_14.00.00.nc)
+mem022: OK (mpasout.2026-12-17_14.00.00.nc)
+mem023: OK (mpasout.2026-12-17_14.00.00.nc)
+mem024: OK (mpasout.2026-12-17_14.00.00.nc)
+mem025: OK (mpasout.2026-12-17_14.00.00.nc)
+mem026: OK (mpasout.2026-12-17_14.00.00.nc)
+mem027: OK (mpasout.2026-12-17_14.00.00.nc)
+mem028: OK (mpasout.2026-12-17_14.00.00.nc)
+mem029: OK (mpasout.2026-12-17_14.00.00.nc)
+mem030: OK (mpasout.2026-12-17_14.00.00.nc)
 
 Summary:
   Complete members: 30/30
   Status: COMPLETE
 
 Processing cycle:
-  SUCCESS: 2026121704.txt
-
-================================================================================
-Cycle: 2026121703
-================================================================================
-mem001: OK (mpasout.2026-12-17_04.00.00.nc)
-mem002: OK (mpasout.2026-12-17_04.00.00.nc)
-mem003: OK (mpasout.2026-12-17_04.00.00.nc)
-mem004: OK (mpasout.2026-12-17_04.00.00.nc)
-mem005: OK (mpasout.2026-12-17_04.00.00.nc)
-mem006: OK (mpasout.2026-12-17_04.00.00.nc)
-mem007: OK (mpasout.2026-12-17_04.00.00.nc)
-mem008: OK (mpasout.2026-12-17_04.00.00.nc)
-mem009: OK (mpasout.2026-12-17_04.00.00.nc)
-mem010: OK (mpasout.2026-12-17_04.00.00.nc)
-mem011: OK (mpasout.2026-12-17_04.00.00.nc)
-mem012: OK (mpasout.2026-12-17_04.00.00.nc)
-mem013: OK (mpasout.2026-12-17_04.00.00.nc)
-mem014: OK (mpasout.2026-12-17_04.00.00.nc)
-mem015: OK (mpasout.2026-12-17_04.00.00.nc)
-mem016: OK (mpasout.2026-12-17_04.00.00.nc)
-mem017: OK (mpasout.2026-12-17_04.00.00.nc)
-mem018: OK (mpasout.2026-12-17_04.00.00.nc)
-mem019: OK (mpasout.2026-12-17_04.00.00.nc)
-mem020: OK (mpasout.2026-12-17_04.00.00.nc)
-mem021: OK (mpasout.2026-12-17_04.00.00.nc)
-mem022: OK (mpasout.2026-12-17_04.00.00.nc)
-mem023: OK (mpasout.2026-12-17_04.00.00.nc)
-mem024: OK (mpasout.2026-12-17_04.00.00.nc)
-mem025: OK (mpasout.2026-12-17_04.00.00.nc)
-mem026: OK (mpasout.2026-12-17_04.00.00.nc)
-mem027: OK (mpasout.2026-12-17_04.00.00.nc)
-mem028: OK (mpasout.2026-12-17_04.00.00.nc)
-mem029: OK (mpasout.2026-12-17_04.00.00.nc)
-mem030: OK (mpasout.2026-12-17_04.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121703.txt
-
-================================================================================
-Cycle: 2026121702
-================================================================================
-mem001: OK (mpasout.2026-12-17_03.00.00.nc)
-mem002: OK (mpasout.2026-12-17_03.00.00.nc)
-mem003: OK (mpasout.2026-12-17_03.00.00.nc)
-mem004: OK (mpasout.2026-12-17_03.00.00.nc)
-mem005: OK (mpasout.2026-12-17_03.00.00.nc)
-mem006: OK (mpasout.2026-12-17_03.00.00.nc)
-mem007: OK (mpasout.2026-12-17_03.00.00.nc)
-mem008: OK (mpasout.2026-12-17_03.00.00.nc)
-mem009: OK (mpasout.2026-12-17_03.00.00.nc)
-mem010: OK (mpasout.2026-12-17_03.00.00.nc)
-mem011: OK (mpasout.2026-12-17_03.00.00.nc)
-mem012: OK (mpasout.2026-12-17_03.00.00.nc)
-mem013: OK (mpasout.2026-12-17_03.00.00.nc)
-mem014: OK (mpasout.2026-12-17_03.00.00.nc)
-mem015: OK (mpasout.2026-12-17_03.00.00.nc)
-mem016: OK (mpasout.2026-12-17_03.00.00.nc)
-mem017: OK (mpasout.2026-12-17_03.00.00.nc)
-mem018: OK (mpasout.2026-12-17_03.00.00.nc)
-mem019: OK (mpasout.2026-12-17_03.00.00.nc)
-mem020: OK (mpasout.2026-12-17_03.00.00.nc)
-mem021: OK (mpasout.2026-12-17_03.00.00.nc)
-mem022: OK (mpasout.2026-12-17_03.00.00.nc)
-mem023: OK (mpasout.2026-12-17_03.00.00.nc)
-mem024: OK (mpasout.2026-12-17_03.00.00.nc)
-mem025: OK (mpasout.2026-12-17_03.00.00.nc)
-mem026: OK (mpasout.2026-12-17_03.00.00.nc)
-mem027: OK (mpasout.2026-12-17_03.00.00.nc)
-mem028: OK (mpasout.2026-12-17_03.00.00.nc)
-mem029: OK (mpasout.2026-12-17_03.00.00.nc)
-mem030: OK (mpasout.2026-12-17_03.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121702.txt
-
-================================================================================
-Cycle: 2026121701
-================================================================================
-mem001: OK (mpasout.2026-12-17_02.00.00.nc)
-mem002: OK (mpasout.2026-12-17_02.00.00.nc)
-mem003: OK (mpasout.2026-12-17_02.00.00.nc)
-mem004: OK (mpasout.2026-12-17_02.00.00.nc)
-mem005: OK (mpasout.2026-12-17_02.00.00.nc)
-mem006: OK (mpasout.2026-12-17_02.00.00.nc)
-mem007: OK (mpasout.2026-12-17_02.00.00.nc)
-mem008: OK (mpasout.2026-12-17_02.00.00.nc)
-mem009: OK (mpasout.2026-12-17_02.00.00.nc)
-mem010: OK (mpasout.2026-12-17_02.00.00.nc)
-mem011: OK (mpasout.2026-12-17_02.00.00.nc)
-mem012: OK (mpasout.2026-12-17_02.00.00.nc)
-mem013: OK (mpasout.2026-12-17_02.00.00.nc)
-mem014: OK (mpasout.2026-12-17_02.00.00.nc)
-mem015: OK (mpasout.2026-12-17_02.00.00.nc)
-mem016: OK (mpasout.2026-12-17_02.00.00.nc)
-mem017: OK (mpasout.2026-12-17_02.00.00.nc)
-mem018: OK (mpasout.2026-12-17_02.00.00.nc)
-mem019: OK (mpasout.2026-12-17_02.00.00.nc)
-mem020: OK (mpasout.2026-12-17_02.00.00.nc)
-mem021: OK (mpasout.2026-12-17_02.00.00.nc)
-mem022: OK (mpasout.2026-12-17_02.00.00.nc)
-mem023: OK (mpasout.2026-12-17_02.00.00.nc)
-mem024: OK (mpasout.2026-12-17_02.00.00.nc)
-mem025: OK (mpasout.2026-12-17_02.00.00.nc)
-mem026: OK (mpasout.2026-12-17_02.00.00.nc)
-mem027: OK (mpasout.2026-12-17_02.00.00.nc)
-mem028: OK (mpasout.2026-12-17_02.00.00.nc)
-mem029: OK (mpasout.2026-12-17_02.00.00.nc)
-mem030: OK (mpasout.2026-12-17_02.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121701.txt
-
-================================================================================
-Cycle: 2026121700
-================================================================================
-mem001: OK (mpasout.2026-12-17_01.00.00.nc)
-mem002: OK (mpasout.2026-12-17_01.00.00.nc)
-mem003: OK (mpasout.2026-12-17_01.00.00.nc)
-mem004: OK (mpasout.2026-12-17_01.00.00.nc)
-mem005: OK (mpasout.2026-12-17_01.00.00.nc)
-mem006: OK (mpasout.2026-12-17_01.00.00.nc)
-mem007: OK (mpasout.2026-12-17_01.00.00.nc)
-mem008: OK (mpasout.2026-12-17_01.00.00.nc)
-mem009: OK (mpasout.2026-12-17_01.00.00.nc)
-mem010: OK (mpasout.2026-12-17_01.00.00.nc)
-mem011: OK (mpasout.2026-12-17_01.00.00.nc)
-mem012: OK (mpasout.2026-12-17_01.00.00.nc)
-mem013: OK (mpasout.2026-12-17_01.00.00.nc)
-mem014: OK (mpasout.2026-12-17_01.00.00.nc)
-mem015: OK (mpasout.2026-12-17_01.00.00.nc)
-mem016: OK (mpasout.2026-12-17_01.00.00.nc)
-mem017: OK (mpasout.2026-12-17_01.00.00.nc)
-mem018: OK (mpasout.2026-12-17_01.00.00.nc)
-mem019: OK (mpasout.2026-12-17_01.00.00.nc)
-mem020: OK (mpasout.2026-12-17_01.00.00.nc)
-mem021: OK (mpasout.2026-12-17_01.00.00.nc)
-mem022: OK (mpasout.2026-12-17_01.00.00.nc)
-mem023: OK (mpasout.2026-12-17_01.00.00.nc)
-mem024: OK (mpasout.2026-12-17_01.00.00.nc)
-mem025: OK (mpasout.2026-12-17_01.00.00.nc)
-mem026: OK (mpasout.2026-12-17_01.00.00.nc)
-mem027: OK (mpasout.2026-12-17_01.00.00.nc)
-mem028: OK (mpasout.2026-12-17_01.00.00.nc)
-mem029: OK (mpasout.2026-12-17_01.00.00.nc)
-mem030: OK (mpasout.2026-12-17_01.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121700.txt
-
-================================================================================
-Cycle: 2026121623
-================================================================================
-mem001: OK (mpasout.2026-12-17_00.00.00.nc)
-mem002: OK (mpasout.2026-12-17_00.00.00.nc)
-mem003: OK (mpasout.2026-12-17_00.00.00.nc)
-mem004: OK (mpasout.2026-12-17_00.00.00.nc)
-mem005: OK (mpasout.2026-12-17_00.00.00.nc)
-mem006: OK (mpasout.2026-12-17_00.00.00.nc)
-mem007: OK (mpasout.2026-12-17_00.00.00.nc)
-mem008: OK (mpasout.2026-12-17_00.00.00.nc)
-mem009: OK (mpasout.2026-12-17_00.00.00.nc)
-mem010: OK (mpasout.2026-12-17_00.00.00.nc)
-mem011: OK (mpasout.2026-12-17_00.00.00.nc)
-mem012: OK (mpasout.2026-12-17_00.00.00.nc)
-mem013: OK (mpasout.2026-12-17_00.00.00.nc)
-mem014: OK (mpasout.2026-12-17_00.00.00.nc)
-mem015: OK (mpasout.2026-12-17_00.00.00.nc)
-mem016: OK (mpasout.2026-12-17_00.00.00.nc)
-mem017: OK (mpasout.2026-12-17_00.00.00.nc)
-mem018: OK (mpasout.2026-12-17_00.00.00.nc)
-mem019: OK (mpasout.2026-12-17_00.00.00.nc)
-mem020: OK (mpasout.2026-12-17_00.00.00.nc)
-mem021: OK (mpasout.2026-12-17_00.00.00.nc)
-mem022: OK (mpasout.2026-12-17_00.00.00.nc)
-mem023: OK (mpasout.2026-12-17_00.00.00.nc)
-mem024: OK (mpasout.2026-12-17_00.00.00.nc)
-mem025: OK (mpasout.2026-12-17_00.00.00.nc)
-mem026: OK (mpasout.2026-12-17_00.00.00.nc)
-mem027: OK (mpasout.2026-12-17_00.00.00.nc)
-mem028: OK (mpasout.2026-12-17_00.00.00.nc)
-mem029: OK (mpasout.2026-12-17_00.00.00.nc)
-mem030: OK (mpasout.2026-12-17_00.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121623.txt
-
-================================================================================
-Cycle: 2026121622
-================================================================================
-mem001: OK (mpasout.2026-12-16_23.00.00.nc)
-mem002: OK (mpasout.2026-12-16_23.00.00.nc)
-mem003: OK (mpasout.2026-12-16_23.00.00.nc)
-mem004: OK (mpasout.2026-12-16_23.00.00.nc)
-mem005: OK (mpasout.2026-12-16_23.00.00.nc)
-mem006: OK (mpasout.2026-12-16_23.00.00.nc)
-mem007: OK (mpasout.2026-12-16_23.00.00.nc)
-mem008: OK (mpasout.2026-12-16_23.00.00.nc)
-mem009: OK (mpasout.2026-12-16_23.00.00.nc)
-mem010: OK (mpasout.2026-12-16_23.00.00.nc)
-mem011: OK (mpasout.2026-12-16_23.00.00.nc)
-mem012: OK (mpasout.2026-12-16_23.00.00.nc)
-mem013: OK (mpasout.2026-12-16_23.00.00.nc)
-mem014: OK (mpasout.2026-12-16_23.00.00.nc)
-mem015: OK (mpasout.2026-12-16_23.00.00.nc)
-mem016: OK (mpasout.2026-12-16_23.00.00.nc)
-mem017: OK (mpasout.2026-12-16_23.00.00.nc)
-mem018: OK (mpasout.2026-12-16_23.00.00.nc)
-mem019: OK (mpasout.2026-12-16_23.00.00.nc)
-mem020: OK (mpasout.2026-12-16_23.00.00.nc)
-mem021: OK (mpasout.2026-12-16_23.00.00.nc)
-mem022: OK (mpasout.2026-12-16_23.00.00.nc)
-mem023: OK (mpasout.2026-12-16_23.00.00.nc)
-mem024: OK (mpasout.2026-12-16_23.00.00.nc)
-mem025: OK (mpasout.2026-12-16_23.00.00.nc)
-mem026: OK (mpasout.2026-12-16_23.00.00.nc)
-mem027: OK (mpasout.2026-12-16_23.00.00.nc)
-mem028: OK (mpasout.2026-12-16_23.00.00.nc)
-mem029: OK (mpasout.2026-12-16_23.00.00.nc)
-mem030: OK (mpasout.2026-12-16_23.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121622.txt
-
-================================================================================
-Cycle: 2026121621
-================================================================================
-mem001: OK (mpasout.2026-12-16_22.00.00.nc)
-mem002: OK (mpasout.2026-12-16_22.00.00.nc)
-mem003: OK (mpasout.2026-12-16_22.00.00.nc)
-mem004: OK (mpasout.2026-12-16_22.00.00.nc)
-mem005: OK (mpasout.2026-12-16_22.00.00.nc)
-mem006: OK (mpasout.2026-12-16_22.00.00.nc)
-mem007: OK (mpasout.2026-12-16_22.00.00.nc)
-mem008: OK (mpasout.2026-12-16_22.00.00.nc)
-mem009: OK (mpasout.2026-12-16_22.00.00.nc)
-mem010: OK (mpasout.2026-12-16_22.00.00.nc)
-mem011: OK (mpasout.2026-12-16_22.00.00.nc)
-mem012: OK (mpasout.2026-12-16_22.00.00.nc)
-mem013: OK (mpasout.2026-12-16_22.00.00.nc)
-mem014: OK (mpasout.2026-12-16_22.00.00.nc)
-mem015: OK (mpasout.2026-12-16_22.00.00.nc)
-mem016: OK (mpasout.2026-12-16_22.00.00.nc)
-mem017: OK (mpasout.2026-12-16_22.00.00.nc)
-mem018: OK (mpasout.2026-12-16_22.00.00.nc)
-mem019: OK (mpasout.2026-12-16_22.00.00.nc)
-mem020: OK (mpasout.2026-12-16_22.00.00.nc)
-mem021: OK (mpasout.2026-12-16_22.00.00.nc)
-mem022: OK (mpasout.2026-12-16_22.00.00.nc)
-mem023: OK (mpasout.2026-12-16_22.00.00.nc)
-mem024: OK (mpasout.2026-12-16_22.00.00.nc)
-mem025: OK (mpasout.2026-12-16_22.00.00.nc)
-mem026: OK (mpasout.2026-12-16_22.00.00.nc)
-mem027: OK (mpasout.2026-12-16_22.00.00.nc)
-mem028: OK (mpasout.2026-12-16_22.00.00.nc)
-mem029: OK (mpasout.2026-12-16_22.00.00.nc)
-mem030: OK (mpasout.2026-12-16_22.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121621.txt
-
-================================================================================
-Cycle: 2026121620
-================================================================================
-mem001: OK (mpasout.2026-12-16_21.00.00.nc)
-mem002: OK (mpasout.2026-12-16_21.00.00.nc)
-mem003: OK (mpasout.2026-12-16_21.00.00.nc)
-mem004: OK (mpasout.2026-12-16_21.00.00.nc)
-mem005: OK (mpasout.2026-12-16_21.00.00.nc)
-mem006: OK (mpasout.2026-12-16_21.00.00.nc)
-mem007: OK (mpasout.2026-12-16_21.00.00.nc)
-mem008: OK (mpasout.2026-12-16_21.00.00.nc)
-mem009: OK (mpasout.2026-12-16_21.00.00.nc)
-mem010: OK (mpasout.2026-12-16_21.00.00.nc)
-mem011: OK (mpasout.2026-12-16_21.00.00.nc)
-mem012: OK (mpasout.2026-12-16_21.00.00.nc)
-mem013: OK (mpasout.2026-12-16_21.00.00.nc)
-mem014: OK (mpasout.2026-12-16_21.00.00.nc)
-mem015: OK (mpasout.2026-12-16_21.00.00.nc)
-mem016: OK (mpasout.2026-12-16_21.00.00.nc)
-mem017: OK (mpasout.2026-12-16_21.00.00.nc)
-mem018: OK (mpasout.2026-12-16_21.00.00.nc)
-mem019: OK (mpasout.2026-12-16_21.00.00.nc)
-mem020: OK (mpasout.2026-12-16_21.00.00.nc)
-mem021: OK (mpasout.2026-12-16_21.00.00.nc)
-mem022: OK (mpasout.2026-12-16_21.00.00.nc)
-mem023: OK (mpasout.2026-12-16_21.00.00.nc)
-mem024: OK (mpasout.2026-12-16_21.00.00.nc)
-mem025: OK (mpasout.2026-12-16_21.00.00.nc)
-mem026: OK (mpasout.2026-12-16_21.00.00.nc)
-mem027: OK (mpasout.2026-12-16_21.00.00.nc)
-mem028: OK (mpasout.2026-12-16_21.00.00.nc)
-mem029: OK (mpasout.2026-12-16_21.00.00.nc)
-mem030: OK (mpasout.2026-12-16_21.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121620.txt
-
-================================================================================
-Cycle: 2026121619
-================================================================================
-mem001: OK (mpasout.2026-12-16_20.00.00.nc)
-mem002: OK (mpasout.2026-12-16_20.00.00.nc)
-mem003: OK (mpasout.2026-12-16_20.00.00.nc)
-mem004: OK (mpasout.2026-12-16_20.00.00.nc)
-mem005: OK (mpasout.2026-12-16_20.00.00.nc)
-mem006: OK (mpasout.2026-12-16_20.00.00.nc)
-mem007: OK (mpasout.2026-12-16_20.00.00.nc)
-mem008: OK (mpasout.2026-12-16_20.00.00.nc)
-mem009: OK (mpasout.2026-12-16_20.00.00.nc)
-mem010: OK (mpasout.2026-12-16_20.00.00.nc)
-mem011: OK (mpasout.2026-12-16_20.00.00.nc)
-mem012: OK (mpasout.2026-12-16_20.00.00.nc)
-mem013: OK (mpasout.2026-12-16_20.00.00.nc)
-mem014: OK (mpasout.2026-12-16_20.00.00.nc)
-mem015: OK (mpasout.2026-12-16_20.00.00.nc)
-mem016: OK (mpasout.2026-12-16_20.00.00.nc)
-mem017: OK (mpasout.2026-12-16_20.00.00.nc)
-mem018: OK (mpasout.2026-12-16_20.00.00.nc)
-mem019: OK (mpasout.2026-12-16_20.00.00.nc)
-mem020: OK (mpasout.2026-12-16_20.00.00.nc)
-mem021: OK (mpasout.2026-12-16_20.00.00.nc)
-mem022: OK (mpasout.2026-12-16_20.00.00.nc)
-mem023: OK (mpasout.2026-12-16_20.00.00.nc)
-mem024: OK (mpasout.2026-12-16_20.00.00.nc)
-mem025: OK (mpasout.2026-12-16_20.00.00.nc)
-mem026: OK (mpasout.2026-12-16_20.00.00.nc)
-mem027: OK (mpasout.2026-12-16_20.00.00.nc)
-mem028: OK (mpasout.2026-12-16_20.00.00.nc)
-mem029: OK (mpasout.2026-12-16_20.00.00.nc)
-mem030: OK (mpasout.2026-12-16_20.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121619.txt
-
-================================================================================
-Cycle: 2026121618
-================================================================================
-mem001: OK (mpasout.2026-12-16_19.00.00.nc)
-mem002: OK (mpasout.2026-12-16_19.00.00.nc)
-mem003: OK (mpasout.2026-12-16_19.00.00.nc)
-mem004: OK (mpasout.2026-12-16_19.00.00.nc)
-mem005: OK (mpasout.2026-12-16_19.00.00.nc)
-mem006: OK (mpasout.2026-12-16_19.00.00.nc)
-mem007: OK (mpasout.2026-12-16_19.00.00.nc)
-mem008: OK (mpasout.2026-12-16_19.00.00.nc)
-mem009: OK (mpasout.2026-12-16_19.00.00.nc)
-mem010: OK (mpasout.2026-12-16_19.00.00.nc)
-mem011: OK (mpasout.2026-12-16_19.00.00.nc)
-mem012: OK (mpasout.2026-12-16_19.00.00.nc)
-mem013: OK (mpasout.2026-12-16_19.00.00.nc)
-mem014: OK (mpasout.2026-12-16_19.00.00.nc)
-mem015: OK (mpasout.2026-12-16_19.00.00.nc)
-mem016: OK (mpasout.2026-12-16_19.00.00.nc)
-mem017: OK (mpasout.2026-12-16_19.00.00.nc)
-mem018: OK (mpasout.2026-12-16_19.00.00.nc)
-mem019: OK (mpasout.2026-12-16_19.00.00.nc)
-mem020: OK (mpasout.2026-12-16_19.00.00.nc)
-mem021: OK (mpasout.2026-12-16_19.00.00.nc)
-mem022: OK (mpasout.2026-12-16_19.00.00.nc)
-mem023: OK (mpasout.2026-12-16_19.00.00.nc)
-mem024: OK (mpasout.2026-12-16_19.00.00.nc)
-mem025: OK (mpasout.2026-12-16_19.00.00.nc)
-mem026: OK (mpasout.2026-12-16_19.00.00.nc)
-mem027: OK (mpasout.2026-12-16_19.00.00.nc)
-mem028: OK (mpasout.2026-12-16_19.00.00.nc)
-mem029: OK (mpasout.2026-12-16_19.00.00.nc)
-mem030: OK (mpasout.2026-12-16_19.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121618.txt
-
-================================================================================
-Cycle: 2026121617
-================================================================================
-mem001: OK (mpasout.2026-12-16_18.00.00.nc)
-mem002: OK (mpasout.2026-12-16_18.00.00.nc)
-mem003: OK (mpasout.2026-12-16_18.00.00.nc)
-mem004: OK (mpasout.2026-12-16_18.00.00.nc)
-mem005: OK (mpasout.2026-12-16_18.00.00.nc)
-mem006: OK (mpasout.2026-12-16_18.00.00.nc)
-mem007: OK (mpasout.2026-12-16_18.00.00.nc)
-mem008: OK (mpasout.2026-12-16_18.00.00.nc)
-mem009: OK (mpasout.2026-12-16_18.00.00.nc)
-mem010: OK (mpasout.2026-12-16_18.00.00.nc)
-mem011: OK (mpasout.2026-12-16_18.00.00.nc)
-mem012: OK (mpasout.2026-12-16_18.00.00.nc)
-mem013: OK (mpasout.2026-12-16_18.00.00.nc)
-mem014: OK (mpasout.2026-12-16_18.00.00.nc)
-mem015: OK (mpasout.2026-12-16_18.00.00.nc)
-mem016: OK (mpasout.2026-12-16_18.00.00.nc)
-mem017: OK (mpasout.2026-12-16_18.00.00.nc)
-mem018: OK (mpasout.2026-12-16_18.00.00.nc)
-mem019: OK (mpasout.2026-12-16_18.00.00.nc)
-mem020: OK (mpasout.2026-12-16_18.00.00.nc)
-mem021: OK (mpasout.2026-12-16_18.00.00.nc)
-mem022: OK (mpasout.2026-12-16_18.00.00.nc)
-mem023: OK (mpasout.2026-12-16_18.00.00.nc)
-mem024: OK (mpasout.2026-12-16_18.00.00.nc)
-mem025: OK (mpasout.2026-12-16_18.00.00.nc)
-mem026: OK (mpasout.2026-12-16_18.00.00.nc)
-mem027: OK (mpasout.2026-12-16_18.00.00.nc)
-mem028: OK (mpasout.2026-12-16_18.00.00.nc)
-mem029: OK (mpasout.2026-12-16_18.00.00.nc)
-mem030: OK (mpasout.2026-12-16_18.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121617.txt
-
-================================================================================
-Cycle: 2026121616
-================================================================================
-mem001: OK (mpasout.2026-12-16_17.00.00.nc)
-mem002: OK (mpasout.2026-12-16_17.00.00.nc)
-mem003: OK (mpasout.2026-12-16_17.00.00.nc)
-mem004: OK (mpasout.2026-12-16_17.00.00.nc)
-mem005: OK (mpasout.2026-12-16_17.00.00.nc)
-mem006: OK (mpasout.2026-12-16_17.00.00.nc)
-mem007: OK (mpasout.2026-12-16_17.00.00.nc)
-mem008: OK (mpasout.2026-12-16_17.00.00.nc)
-mem009: OK (mpasout.2026-12-16_17.00.00.nc)
-mem010: OK (mpasout.2026-12-16_17.00.00.nc)
-mem011: OK (mpasout.2026-12-16_17.00.00.nc)
-mem012: OK (mpasout.2026-12-16_17.00.00.nc)
-mem013: OK (mpasout.2026-12-16_17.00.00.nc)
-mem014: OK (mpasout.2026-12-16_17.00.00.nc)
-mem015: OK (mpasout.2026-12-16_17.00.00.nc)
-mem016: OK (mpasout.2026-12-16_17.00.00.nc)
-mem017: OK (mpasout.2026-12-16_17.00.00.nc)
-mem018: OK (mpasout.2026-12-16_17.00.00.nc)
-mem019: OK (mpasout.2026-12-16_17.00.00.nc)
-mem020: OK (mpasout.2026-12-16_17.00.00.nc)
-mem021: OK (mpasout.2026-12-16_17.00.00.nc)
-mem022: OK (mpasout.2026-12-16_17.00.00.nc)
-mem023: OK (mpasout.2026-12-16_17.00.00.nc)
-mem024: OK (mpasout.2026-12-16_17.00.00.nc)
-mem025: OK (mpasout.2026-12-16_17.00.00.nc)
-mem026: OK (mpasout.2026-12-16_17.00.00.nc)
-mem027: OK (mpasout.2026-12-16_17.00.00.nc)
-mem028: OK (mpasout.2026-12-16_17.00.00.nc)
-mem029: OK (mpasout.2026-12-16_17.00.00.nc)
-mem030: OK (mpasout.2026-12-16_17.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121616.txt
-
-================================================================================
-Cycle: 2026121615
-================================================================================
-mem001: OK (mpasout.2026-12-16_16.00.00.nc)
-mem002: OK (mpasout.2026-12-16_16.00.00.nc)
-mem003: OK (mpasout.2026-12-16_16.00.00.nc)
-mem004: OK (mpasout.2026-12-16_16.00.00.nc)
-mem005: OK (mpasout.2026-12-16_16.00.00.nc)
-mem006: OK (mpasout.2026-12-16_16.00.00.nc)
-mem007: OK (mpasout.2026-12-16_16.00.00.nc)
-mem008: OK (mpasout.2026-12-16_16.00.00.nc)
-mem009: OK (mpasout.2026-12-16_16.00.00.nc)
-mem010: OK (mpasout.2026-12-16_16.00.00.nc)
-mem011: OK (mpasout.2026-12-16_16.00.00.nc)
-mem012: OK (mpasout.2026-12-16_16.00.00.nc)
-mem013: OK (mpasout.2026-12-16_16.00.00.nc)
-mem014: OK (mpasout.2026-12-16_16.00.00.nc)
-mem015: OK (mpasout.2026-12-16_16.00.00.nc)
-mem016: OK (mpasout.2026-12-16_16.00.00.nc)
-mem017: OK (mpasout.2026-12-16_16.00.00.nc)
-mem018: OK (mpasout.2026-12-16_16.00.00.nc)
-mem019: OK (mpasout.2026-12-16_16.00.00.nc)
-mem020: OK (mpasout.2026-12-16_16.00.00.nc)
-mem021: OK (mpasout.2026-12-16_16.00.00.nc)
-mem022: OK (mpasout.2026-12-16_16.00.00.nc)
-mem023: OK (mpasout.2026-12-16_16.00.00.nc)
-mem024: OK (mpasout.2026-12-16_16.00.00.nc)
-mem025: OK (mpasout.2026-12-16_16.00.00.nc)
-mem026: OK (mpasout.2026-12-16_16.00.00.nc)
-mem027: OK (mpasout.2026-12-16_16.00.00.nc)
-mem028: OK (mpasout.2026-12-16_16.00.00.nc)
-mem029: OK (mpasout.2026-12-16_16.00.00.nc)
-mem030: OK (mpasout.2026-12-16_16.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121615.txt
-
-================================================================================
-Cycle: 2026121614
-================================================================================
-mem001: OK (mpasout.2026-12-16_15.00.00.nc)
-mem002: OK (mpasout.2026-12-16_15.00.00.nc)
-mem003: OK (mpasout.2026-12-16_15.00.00.nc)
-mem004: OK (mpasout.2026-12-16_15.00.00.nc)
-mem005: OK (mpasout.2026-12-16_15.00.00.nc)
-mem006: OK (mpasout.2026-12-16_15.00.00.nc)
-mem007: OK (mpasout.2026-12-16_15.00.00.nc)
-mem008: OK (mpasout.2026-12-16_15.00.00.nc)
-mem009: OK (mpasout.2026-12-16_15.00.00.nc)
-mem010: OK (mpasout.2026-12-16_15.00.00.nc)
-mem011: OK (mpasout.2026-12-16_15.00.00.nc)
-mem012: OK (mpasout.2026-12-16_15.00.00.nc)
-mem013: OK (mpasout.2026-12-16_15.00.00.nc)
-mem014: OK (mpasout.2026-12-16_15.00.00.nc)
-mem015: OK (mpasout.2026-12-16_15.00.00.nc)
-mem016: OK (mpasout.2026-12-16_15.00.00.nc)
-mem017: OK (mpasout.2026-12-16_15.00.00.nc)
-mem018: OK (mpasout.2026-12-16_15.00.00.nc)
-mem019: OK (mpasout.2026-12-16_15.00.00.nc)
-mem020: OK (mpasout.2026-12-16_15.00.00.nc)
-mem021: OK (mpasout.2026-12-16_15.00.00.nc)
-mem022: OK (mpasout.2026-12-16_15.00.00.nc)
-mem023: OK (mpasout.2026-12-16_15.00.00.nc)
-mem024: OK (mpasout.2026-12-16_15.00.00.nc)
-mem025: OK (mpasout.2026-12-16_15.00.00.nc)
-mem026: OK (mpasout.2026-12-16_15.00.00.nc)
-mem027: OK (mpasout.2026-12-16_15.00.00.nc)
-mem028: OK (mpasout.2026-12-16_15.00.00.nc)
-mem029: OK (mpasout.2026-12-16_15.00.00.nc)
-mem030: OK (mpasout.2026-12-16_15.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121614.txt
-
-================================================================================
-Cycle: 2026121613
-================================================================================
-mem001: OK (mpasout.2026-12-16_14.00.00.nc)
-mem002: OK (mpasout.2026-12-16_14.00.00.nc)
-mem003: OK (mpasout.2026-12-16_14.00.00.nc)
-mem004: OK (mpasout.2026-12-16_14.00.00.nc)
-mem005: OK (mpasout.2026-12-16_14.00.00.nc)
-mem006: OK (mpasout.2026-12-16_14.00.00.nc)
-mem007: OK (mpasout.2026-12-16_14.00.00.nc)
-mem008: OK (mpasout.2026-12-16_14.00.00.nc)
-mem009: OK (mpasout.2026-12-16_14.00.00.nc)
-mem010: OK (mpasout.2026-12-16_14.00.00.nc)
-mem011: OK (mpasout.2026-12-16_14.00.00.nc)
-mem012: OK (mpasout.2026-12-16_14.00.00.nc)
-mem013: OK (mpasout.2026-12-16_14.00.00.nc)
-mem014: OK (mpasout.2026-12-16_14.00.00.nc)
-mem015: OK (mpasout.2026-12-16_14.00.00.nc)
-mem016: OK (mpasout.2026-12-16_14.00.00.nc)
-mem017: OK (mpasout.2026-12-16_14.00.00.nc)
-mem018: OK (mpasout.2026-12-16_14.00.00.nc)
-mem019: OK (mpasout.2026-12-16_14.00.00.nc)
-mem020: OK (mpasout.2026-12-16_14.00.00.nc)
-mem021: OK (mpasout.2026-12-16_14.00.00.nc)
-mem022: OK (mpasout.2026-12-16_14.00.00.nc)
-mem023: OK (mpasout.2026-12-16_14.00.00.nc)
-mem024: OK (mpasout.2026-12-16_14.00.00.nc)
-mem025: OK (mpasout.2026-12-16_14.00.00.nc)
-mem026: OK (mpasout.2026-12-16_14.00.00.nc)
-mem027: OK (mpasout.2026-12-16_14.00.00.nc)
-mem028: OK (mpasout.2026-12-16_14.00.00.nc)
-mem029: OK (mpasout.2026-12-16_14.00.00.nc)
-mem030: OK (mpasout.2026-12-16_14.00.00.nc)
-
-Summary:
-  Complete members: 30/30
-  Status: COMPLETE
-
-Processing cycle:
-  SUCCESS: 2026121613.txt
+  SUCCESS: 2026121713.txt
 
 ================================================================================
