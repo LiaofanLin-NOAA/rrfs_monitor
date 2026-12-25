@@ -13,36 +13,36 @@ temperature_2m
   Variable: t2m
   Long name: 2-meter temperature
   Units: K
-  Spread percentile 1: 117.728401
-  Spread percentile 10: 121.832405
-  Spread spatial mean: 128.458298
-  Spread percentile 90: 135.594986
-  Spread percentile 99: 142.455322
-  Minimum: 0.000000
+  Spread percentile 1: 0.185381
+  Spread percentile 10: 0.288086
+  Spread spatial mean: 0.719984
+  Spread percentile 90: 1.292382
+  Spread percentile 99: 2.842520
+  Minimum: 239.234726
   Maximum: 299.355927
 
 specific_humidity_2m
   Variable: q2
   Long name: 2-meter specific humidity
   Units: kg kg^{-1}
-  Spread percentile 1: 0.000199
-  Spread percentile 10: 0.000373
-  Spread spatial mean: 0.001297
-  Spread percentile 90: 0.002766
-  Spread percentile 99: 0.006388
-  Minimum: 0.000000
+  Spread percentile 1: 0.000026
+  Spread percentile 10: 0.000053
+  Spread spatial mean: 0.000250
+  Spread percentile 90: 0.000523
+  Spread percentile 99: 0.001582
+  Minimum: 0.000009
   Maximum: 0.020350
 
 soil_moisture_layer1
   Variable: smois
   Long name: Soil moisture (layer 1)
   Units: m^3 m^{-3}
-  Spread percentile 1: 0.017974
-  Spread percentile 10: 0.030472
-  Spread spatial mean: 0.054147
-  Spread percentile 90: 0.080259
-  Spread percentile 99: 0.100672
-  Minimum: 0.000000
+  Spread percentile 1: 0.000015
+  Spread percentile 10: 0.000116
+  Spread spatial mean: 0.004908
+  Spread percentile 90: 0.014831
+  Spread percentile 99: 0.026595
+  Minimum: 0.021707
   Maximum: 1.000000
 
 soil_temperature_layer1
